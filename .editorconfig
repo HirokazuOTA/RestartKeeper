@@ -1,0 +1,13 @@
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 4
+
+[*.{csproj,slnx,props,targets,json,yml,yaml}]
+indent_size = 2
+
+# Windows PowerShell 5.1 と Inno Setup は BOM がないと日本語を Shift-JIS として読むため、BOM 付きで保存する
+[*.{ps1,iss}]
+charset = utf-8-bom

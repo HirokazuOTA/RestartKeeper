@@ -1,0 +1,24 @@
+# 改行コードはリポジトリ内では LF に正規化し、チェックアウト時は OS（Git の設定）に任せる
+* text=auto
+
+# C# の差分で関数名を見出しに出す
+*.cs      text diff=csharp
+
+# Windows 専用ツールで扱うファイルは CRLF で取り出す
+#   build.ps1 / *.iss は UTF-8（BOM 付き）で保存すること。
+#   BOM がないと Windows PowerShell 5.1 と Inno Setup が Shift-JIS として読み、日本語が化ける
+*.ps1     text eol=crlf
+*.iss     text eol=crlf
+*.bat     text eol=crlf
+*.cmd     text eol=crlf
+*.sln     text eol=crlf
+*.slnx    text eol=crlf
+*.csproj  text eol=crlf
+
+# バイナリ
+*.ico     binary
+*.png     binary
+*.jpg     binary
+*.gif     binary
+*.exe     binary
+*.dll     binary

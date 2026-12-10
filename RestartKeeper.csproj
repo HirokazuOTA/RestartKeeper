@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!--
+      .NET Framework 4.7.2 で動かす（Windows 8.1 対応のため）。
+      4.7.2 は Windows 10（1803 以降）／11 には最初から入っている。Windows 8.1 には 4.8 を入れて使う。
+    -->
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <!-- .NET Framework では暗黙の using が使えないため GlobalUsings.cs で指定 -->
+    <ImplicitUsings>disable</ImplicitUsings>
+    <!-- 32ビット版・64ビット版のどちらの Windows でも動かす -->
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+    <AssemblyName>RestartKeeper</AssemblyName>
+    <RootNamespace>RestartKeeper</RootNamespace>
+    <Product>RestartKeeper（自動再起動ツール）</Product>
+    <Company>NEXTAGE</Company>
+    <Version>1.0.0</Version>
+    <!-- EXE・ショートカット・タスクバーに表示されるアイコン -->
+    <ApplicationIcon>app.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" Version="8.0.5" />
+    <!-- .NET Framework の開発パックが入っていない PC でもビルドできるように -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>
