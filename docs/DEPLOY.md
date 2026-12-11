@@ -33,6 +33,7 @@
 | `version.json` | 最新版の情報（バージョン、インストーラーのURL、SHA-256、変更内容）。各PCが1日1回読む |
 | `RestartKeeper-Setup-<バージョン>.exe` | そのバージョンのインストーラー。自動アップデートで使う。**古いバージョンのものも消さない**（配布を止めるときに使う） |
 | `RestartKeeper-Setup.exe` | 最新版と同じもの（固定のファイル名）。初回インストールの案内用 |
+| `index.html` | ダウンロードページ（リポジトリの `web\index.html`）。最新バージョンと変更内容は `version.json` から読むので、**リリースのたびに置き直す必要はない**。ページの文面を変えたときだけ、次のコマンドで置く：`scp web\index.html nextage-web@nextage-web.sakura.ne.jp:/home/nextage-web/www/next-age/restartkeeper/` |
 
 SSH のパスワードや秘密鍵は、このリポジトリに書かないでください。
 

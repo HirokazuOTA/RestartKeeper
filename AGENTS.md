@@ -36,6 +36,7 @@
 | `Compat.cs` | .NET Framework で足りないものの補い（`IsExternalInit`、`UiFont`） |
 | `GlobalUsings.cs` | 共通の using（暗黙の using を無効にしているため） |
 | `build.ps1` / `deploy.ps1` / `installer/RestartKeeper.iss` | リリース用ビルド / 配布 / インストーラー |
+| `web/index.html` | 配布先のダウンロードページ（`version.json` を読んで最新バージョンを表示） |
 
 ## 監視の仕組み（変えるときの注意）
 
